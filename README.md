@@ -64,3 +64,11 @@ Réalisation complète et réelle du Lab 13 avec **Docker Desktop (`29.9.2`)**, 
 **Figure 13 — Workflow GitHub Actions réussi (`publish-ghcr`, vert en `36s`).**
 
 ![Actions GHCR Lab 13](captures/13-github-actions-ghcr.png)
+
+**Figure 14 — Dépôt et tags `latest` / `1.0` publiés en réel sur Docker Hub (`ouiam111oui/mon-app-devops`).**
+
+![Tags Docker Hub](captures/14-dockerhub-tags.png)
+
+**Figure 15 — Package public publié en réel sur GitHub Container Registry (GHCR).**
+
+![Package GHCR](captures/15-github-package-ghcr.png)
