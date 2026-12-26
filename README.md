@@ -27,3 +27,13 @@ docker push ghcr.io/ouiamelmoutfi-lab/lab-13-registres-docker-hub-et-ghcr:1.0
 ![Vérification locale](captures/01-verification-locale.png)
 
 > **Remarque :** La publication sur **Docker Hub** nécessite votre propre compte/token Docker Hub (`docker login`). La publication sur **GHCR** est automatisée via GitHub Actions (`GITHUB_TOKEN` intégré).
+
+## Captures GitHub réelles
+
+**Figure 02 — Page principale du dépôt GitHub.**
+
+![Dépôt GitHub Lab 13](captures/02-github-repo.png)
+
+**Figure 03 — Workflow GitHub Actions GHCR réussi (publish-ghcr, vert en 36s).**
+
+![Actions GHCR Lab 13](captures/03-github-actions-ghcr.png)
