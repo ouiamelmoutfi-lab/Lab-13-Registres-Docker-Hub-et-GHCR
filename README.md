@@ -1,8 +1,9 @@
 # Lab 13 — Maîtriser les Registres Docker : Docker Hub et GHCR
 
-Réalisation complète et réelle du Lab 13 avec **Docker Desktop (`29.9.2`)** et **GitHub Container Registry (GHCR)** via GitHub Actions. L'image `ghcr.io/ouiamelmoutfi-lab/lab-13-registres-docker-hub-et-ghcr:1.0` (et `latest`, digest `sha256:f2003d870367b3d869e16bcbed87d909230278c4b7fe04436d4c2bbb253c62fc`, package public) a été construite et publiée automatiquement par GitHub Actions, puis **réellement téléchargée (`docker pull`) et exécutée en local** pour validation.
+Réalisation complète et réelle du Lab 13 avec **Docker Desktop (`29.9.2`)**, **Docker Hub** (`ouiam111oui/mon-app-devops`) et **GitHub Container Registry (GHCR)** (`ghcr.io/ouiamelmoutfi-lab/lab-13-registres-docker-hub-et-ghcr`). Les deux images (`1.0` et `latest`) sont publiées **en réel** sur **les deux registres** avec le même digest `sha256:f2003d870367b3d869e16bcbed87d909230278c4b7fe04436d4c2bbb253c62fc`, puis téléchargées (`docker pull`) et exécutées localement.
 
-> **Remarque importante (Docker Hub) :** La connexion et la publication vers **Docker Hub** (`docker login` / `docker push`) nécessitent votre propre compte/token Docker Hub. Aucun push Docker Hub n'a été simulé ; les commandes de tagging local sont illustrées et les commandes `docker login` / `docker push` sont fournies ci-dessous. La publication **GHCR**, elle, est **100 % réelle et vérifiée**.
+- **Docker Hub :** https://hub.docker.com/r/ouiam111oui/mon-app-devops
+- **GHCR (GitHub Packages) :** https://github.com/ouiamelmoutfi-lab/Lab-13-Registres-Docker-Hub-et-GHCR/pkgs/container/lab-13-registres-docker-hub-et-ghcr
 
 ## Préparation et code source
 
@@ -44,27 +45,22 @@ Réalisation complète et réelle du Lab 13 avec **Docker Desktop (`29.9.2`)** e
 
 ![Logs conteneur](captures/09-logs-ghcr.png)
 
-## Commandes Docker Hub (à exécuter avec votre compte)
+## Publication réelle sur Docker Hub (`ouiam111oui/mon-app-devops`)
 
-```bash
-docker build -t mon-app:dev .
-docker login
-docker tag mon-app:dev <votre-user>/mon-app-devops:1.0
-docker tag mon-app:dev <votre-user>/mon-app-devops:latest
-docker push <votre-user>/mon-app-devops:1.0
-docker push <votre-user>/mon-app-devops:latest
-docker rmi <votre-user>/mon-app-devops:1.0
-docker pull <votre-user>/mon-app-devops:1.0
-```
+**Figure 10 — `docker tag` et `docker push` réels de `1.0` et `latest` vers Docker Hub.**
+
+![Push réel Docker Hub](captures/10-dockerhub-push.png)
+
+**Figure 11 — Suppression locale (`docker rmi`) et re-téléchargement réel (`docker pull`) depuis Docker Hub.**
+
+![RMI et Pull Docker Hub](captures/11-dockerhub-rmi-pull.png)
 
 ## Captures GitHub et GHCR réelles
 
-**Figure 10 — Page principale du dépôt GitHub.**
+**Figure 12 — Page principale du dépôt GitHub.**
 
-![Dépôt GitHub Lab 13](captures/10-github-repo.png)
+![Dépôt GitHub Lab 13](captures/12-github-repo.png)
 
-**Figure 11 — Workflow GitHub Actions réussi (`publish-ghcr`, vert en `36s`).**
+**Figure 13 — Workflow GitHub Actions réussi (`publish-ghcr`, vert en `36s`).**
 
-![Actions GHCR Lab 13](captures/11-github-actions-ghcr.png)
-
-> **Package GHCR public vérifié :** `https://github.com/ouiamelmoutfi-lab/Lab-13-Registres-Docker-Hub-et-GHCR/pkgs/container/lab-13-registres-docker-hub-et-ghcr` (tags `1.0` et `latest`).
+![Actions GHCR Lab 13](captures/13-github-actions-ghcr.png)
