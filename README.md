@@ -20,4 +20,10 @@ docker tag mon-app:dev ghcr.io/ouiamelmoutfi-lab/lab-13-registres-docker-hub-et-
 docker push ghcr.io/ouiamelmoutfi-lab/lab-13-registres-docker-hub-et-ghcr:1.0
 ```
 
+## Captures
+
+**Figure 01 — Vérification syntaxique de `app.py` et du workflow GitHub Actions.**
+
+![Vérification locale](captures/01-verification-locale.png)
+
 > **Remarque :** La publication sur **Docker Hub** nécessite votre propre compte/token Docker Hub (`docker login`). La publication sur **GHCR** est automatisée via GitHub Actions (`GITHUB_TOKEN` intégré).
